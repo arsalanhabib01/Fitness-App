@@ -1,0 +1,50 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: "Fira Sans Condensed", sans-serif;
+}
+h1 {
+  font-family: "Roboto", sans-serif;
+}
+.container{
+  width: 800px;
+  max-width: 100%;
+  margin: auto;
+  padding-top: 20px;
+}
+header{
+  display: flex;
+  justify-content: space-between;
+  background-color: #222;
+  color: white;
+  padding: 10px 0;
+  text-align: center;
+  h1{
+    padding-left: 40px;
+  }
+}
+
+header a{
+  padding: 0 40px;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+header a:hover{
+  text-decoration: underline;
+}
+nav ul{
+  padding-top: 10px;
+  list-style: none;
+  display: flex;
+}
+nav ul li{
+  margin-right: 20px;
+}
+
+footer{
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+}
