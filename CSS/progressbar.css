@@ -1,0 +1,43 @@
+/* Progress Bar Styles */
+.progress-container {
+  margin-top: 40px;
+  width: 220px;
+  padding: 20px;
+  background: #f5f5f5;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Title */
+.progress-title {
+  text-align: center;
+  margin-bottom: 60px;
+  font-size: 30px;
+}
+
+/* Percentage text */
+#progressText {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 22px;
+  /* font-weight: bold; */
+}
+
+/* Progress bar track */
+.progress-track {
+  width: 100%;
+  height: 25px;
+  background: #ddd;
+  border-radius: 10px;
+  margin-bottom: 140px;
+  overflow: hidden;
+}
+
+/* Actual progress bar */
+.progress-bar {
+  height: 100%;
+  width: 0;
+  background: #4CAF50;
+  transition: width 0.5s ease;
+}

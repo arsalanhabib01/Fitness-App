@@ -3,15 +3,22 @@
   padding: 0;
   font-family: "Fira Sans Condensed", sans-serif;
 }
+body{
+  background-color:#F9F9F9;
+}
 h1 {
   font-family: "Roboto", sans-serif;
 }
+
+/* Container Styles */
 .container{
-  width: 800px;
+  width: 900px;
   max-width: 100%;
   margin: auto;
   padding-top: 20px;
 }
+
+/* Header and Navigation Styles */
 header{
   display: flex;
   justify-content: space-between;
@@ -23,26 +30,27 @@ header{
     padding-left: 40px;
   }
 }
-
-header a{
+nav ul{
+  display: flex;
+  padding-top: 10px;
+  list-style: none;
+}
+nav ul li{
+  margin-right: 20px;
+}
+nav ul li a{
   padding: 0 40px;
   color: white;
   text-decoration: none;
   font-size: 18px;
 }
-header a:hover{
+nav ul li a:hover{
   text-decoration: underline;
 }
-nav ul{
-  padding-top: 10px;
-  list-style: none;
-  display: flex;
-}
-nav ul li{
-  margin-right: 20px;
-}
 
+/* Footer Styles */
 footer{
+  margin-top: 40px;
   background-color: #222;
   color: white;
   text-align: center;
